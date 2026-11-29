@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "picCASO"
+type: software
+abstract: "Simulate how quorum-sensing-coupled microbial strains grow and pattern themselves on a two-dimensional surface, from any starting arrangement."
+authors:
+  - given-names: "Sankalpa"
+    family-names: "Venkatraghavan"
+  - given-names: "Sathvik"
+    family-names: "Anantakrishnan"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/picCASO"
+url: "https://ramanlab.github.io/software/piccaso/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Probing patterning in microbial consortia with a cellular automaton for spatial organisation"
+  authors:
+    - given-names: "Sankalpa"
+      family-names: "Venkatraghavan"
+    - given-names: "Sathvik"
+      family-names: "Anantakrishnan"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Scientific Reports"
+  year: 2022
+  volume: "12"
+  start: "17159"
+  doi: "10.1038/s41598-022-20705-7"
+
